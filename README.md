@@ -1,17 +1,19 @@
+<div align="center">
+
+<img src="./assets/deepseek-icon.svg" width="76" height="76" alt="DeepSeek Clean Prompt" />
+
 # deepseek-clean-prompt
 
-<p align="center">
-  <strong>给 DeepSeek（及国产思考模型）去“蓝鲸鱼味 / 鱼八股 / 道德教官腔”的低 Token 通用 System Prompt</strong><br/>
-  50 轮高压实测验证 · 思考与输出 Token 反降 46%–64% · 兼顾日常聊天自然度与纯技术问答锐度
-</p>
+**给 DeepSeek 等思考模型去“蓝鲸鱼味 / 鱼八股 / 教官腔”的低 Token 通用 System Prompt**
 
-<p align="center">
-  <a href="README.md">中文文档</a> ·
-  <a href="README_EN.md">English</a> ·
-  <a href="PROMPT.md">一键复制与客户端配置</a> ·
-  <a href="docs/methodology.md">底层原理解剖</a> ·
-  <a href="LICENSE">MIT License</a>
-</p>
+**简体中文** | [English](./README_EN.md) · [一键复制与配置](./PROMPT.md) · [原理解剖](./docs/methodology.md)
+
+[![Prompt](https://img.shields.io/badge/System%20Prompt-v3.5%20(~490%20tok)-4D6BFE)](./prompts/v3.5.txt)
+[![Benchmark](https://img.shields.io/badge/50--Turn%20Stress%20Test-0%20Violations-2EA043)](./docs/methodology.md)
+[![Token Cost](https://img.shields.io/badge/Output%20Tokens--46%25%20to%20--64%25-00A1D6)](#50-轮高压实测对比deepseek-v41-flash--reasoning_efforthigh)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+</div>
 
 ---
 
