@@ -5,6 +5,8 @@ description: Low-token system prompt and anti-cliche communication rules for Dee
 
 # DeepSeek Clean Prompt
 
+> **Note on Usage:** Because reasoning-chain framing and tone rules work best when resident from turn 1, **pasting `prompts/v3.5.txt` directly into your client's System Prompt is the primary recommended method**. This `SKILL.md` serves as an optional compatibility wrapper for Agent CLIs/clients that lock down their built-in System Prompt (enabling explicit manual invocation at the start of a session).
+
 Apply the communication and reasoning rules below when conversing with the user, especially on reasoning-enabled models (DeepSeek Flash / V4 / R1, GLM, Qwen, MiniMax, etc.).
 
 ## Core Rules (v3.5)

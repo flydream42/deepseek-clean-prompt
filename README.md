@@ -136,7 +136,10 @@ python3 benchmark/run_bench.py \
 python3 benchmark/audit_metrics.py results/baseline_results.json results/v3_5_results.json
 ```
 
-也支持作为 Agent Skill 直接安装：
+### 关于可选的 `SKILL.md` 兼容包装
+
+> [!NOTE]
+> **首选直接复制 [`prompts/v3.5.txt`](prompts/v3.5.txt) 贴进 System Prompt。** 语气与思考链定性规则必须从首轮 `<think>` 常驻生效；按需触发的 Skill 在模型主动调用前无法拦截第一轮抢跑。仓库内附带的 [`SKILL.md`](SKILL.md) 仅面向**无法直接修改内置系统提示词的 Agent 客户端**（可在对话开头手动调用注入），或用于 `skills.sh` 便捷拉取：
 
 ```bash
 npx skills add flydream42/deepseek-clean-prompt

@@ -61,7 +61,7 @@ Evaluated across 10 sanitized scenarios (30 standard turns `S1–S8` + 20 ten-tu
 
 1. Copy the full prompt from [prompts/v3.5.txt](prompts/v3.5.txt) (or [PROMPT.md](PROMPT.md)) into your client's System Prompt (Cherry Studio, Alma, OpenWebUI, ChatBox, or API `system` message).
 2. For very long conversations (**20K–30K+ tokens** on Flash-tier models), static system prompts naturally dilute — either start a fresh thread with a neutral fact summary, or append the 50-char reminder in [prompts/tail-anchor.txt](prompts/tail-anchor.txt).
-3. Or install as an Agent Skill:
+3. **Optional `SKILL.md` compatibility wrapper**: Always prefer pasting [prompts/v3.5.txt](prompts/v3.5.txt) directly into your client's **System Prompt**, since tone and `<think>` framing must be resident from turn 1 (on-demand skills cannot intercept turn 1 before being invoked). The bundled [SKILL.md](SKILL.md) is provided strictly for Agent CLIs/clients where the built-in system prompt cannot be edited (manual invocation at session start) or for convenient distribution via `skills.sh`:
 
 ```bash
 npx skills add flydream42/deepseek-clean-prompt
